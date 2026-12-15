@@ -1,0 +1,128 @@
+// ===== MINI STRING COMPILER TEST FILE =====
+// Testing all string operations and control flow
+
+// ===== BASIC STRING DECLARATIONS =====
+string text = "Hello World";
+println(text);
+
+// ===== STRING OPERATIONS =====
+
+// Concat - join strings
+string greeting = concat("Hello", " World");
+println(greeting);
+
+// Substring - extract part of string
+println(substring("Hello World", 0, 5));
+
+// Length - get string length (non-whitespace)
+println(length("Hello World"));
+
+// Reverse - reverse string
+println(reverse("world"));
+
+// Replace - replace text
+println(replace("Hello World", "World", "Universe"));
+
+// CharAt - get character at position
+println(charAt("Hello", 1));
+
+// IndexOf - find substring position
+println(indexOf("Hello World", "World"));
+
+// ===== PATTERN MANIPULATION =====
+
+// Rotate - rotate string by n positions
+println(rotate("hello", 2));
+
+// Shuffle - randomly shuffle characters
+println(shuffle("hello"));
+
+// ===== CASE CONVERSION =====
+
+// toUpper - convert to uppercase
+println(toUpper("hello"));
+
+// toLower - convert to lowercase
+println(toLower("HELLO"));
+
+// Capitalize - capitalize each word
+println(capitalize("hello world"));
+
+// toUpperFirst - capitalize first letter only
+println(toUpperFirst("hello world"));
+
+// SwapCase - swap case of each character
+println(swapCase("Hello World"));
+
+// ===== STRING ANALYSIS =====
+
+// Count vowels
+int v1 = countVowels("Hello World");
+println(v1);
+
+// Count consonants  
+int c1 = countConsonants("Hello World");
+println(c1);
+
+// Count both vowels and consonants
+countVC("Hello World");
+countVC("The quick brown fox jumps over the lazy dog");
+
+// Palindrome check
+bool p1 = palindrome("racecar");
+println(p1);
+
+bool p2 = palindrome("hello");
+println(p2);
+
+// ===== IF-ELSE CONDITIONAL TESTS =====
+
+// Test 1: Simple if with palindrome check
+string word1 = "racecar";
+bool isPalin = palindrome(word1);
+if (isPalin) {
+    println("It is a palindrome!");
+}
+
+// Test 2: If-else with palindrome check
+string word2 = "hello";
+bool check = palindrome(word2);
+if (check) {
+    println("This is a palindrome");
+} else {
+    println("This is NOT a palindrome");
+}
+
+// Test 3: If-else with vowel counting
+int vCount = countVowels("Education");
+if (vCount > 3) {
+    println("Many vowels found");
+} else {
+    println("Few vowels");
+}
+
+// Test 4: If-else with integer comparison
+int num1 = 10;
+int num2 = 5;
+if (num1 > num2) {
+    println("num1 is greater");
+} else {
+    println("num2 is greater");
+}
+
+// Test 5: If-else with boolean
+bool flag = true;
+if (flag) {
+    println("Flag is true");
+} else {
+    println("Flag is false");
+}
+
+// Test 6: If-else with string comparison
+string str1 = "apple";
+string str2 = "apple";
+if (str1 == str2) {
+    println("Strings are equal");
+} else {
+    println("Strings are different");
+}
